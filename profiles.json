@@ -124,6 +124,9 @@
   "1/Angel_Beats_1st_1.01_Scene.pck": {
     "profile": 0
   },
+  "1/Angel_Beats_Operation_Wars_iOS_Starter_Build1.0.5.2_Scene.pck": {
+    "profile": 14
+  },
   "1/ChihayaRolling_Scene.pck": {
     "profile": 6
   },
@@ -169,6 +172,12 @@
   "1/LAMUNATION_Scene.pck": {
     "profile": 0
   },
+  "1/Little_Busters_SS_Vol.1_iOS_V1.0.0_Scene.pck": {
+    "profile": 12
+  },
+  "1/Little_Busters_SS_Vol.1_iOS_V1.0.1_Scene.pck": {
+    "profile": 12
+  },
   "1/Little_Busters_SS_Vol.1_V1.0.1_Scene.pck": {
     "profile": 12
   },
@@ -182,7 +191,7 @@
     "profile": 13
   },
   "1/Little_Busters_SS_Vol.5_V1.0.0_Scene.pck": {
-    "profile": 10
+    "profile": 14
   },
   "1/LOOPERS_PLUS_Scene.pck": {
     "profile": 0
@@ -208,6 +217,24 @@
   "1/planetarian_HD_steam_ZH_Scene.pck": {
     "profile": 2,
     "allow_invalid": true
+  },
+  "1/planetarian_iOS_V1.0.0_JP_Scene.pck": {
+    "profile": 12
+  },
+  "1/planetarian_iOS_V1.0.1_JP_Scene.pck": {
+    "profile": 12
+  },
+  "1/planetarian_iOS_V1.0.2_EN_Scene.pck": {
+    "profile": 13
+  },
+  "1/planetarian_iOS_V1.0.2_JP_Scene.pck": {
+    "profile": 13
+  },
+  "1/planetarian_iOS_V1.0.3_EN_Scene.pck": {
+    "profile": 14
+  },
+  "1/planetarian_iOS_V1.0.3_JP_Scene.pck": {
+    "profile": 14
   },
   "1/Rewrite_Cradles_Tale_Scene.pck": {
     "profile": 0
@@ -249,7 +276,7 @@
     "profile": 0
   },
   "1/Summer_Pockets_Reflection_Blue_Mobile_iOS_Scene.pck": {
-    "profile": 10
+    "profile": 14
   },
   "1/Summer_Pockets_Reflection_Blue_Mobile_Scene.pck": {
     "profile": 10
@@ -475,6 +502,12 @@
   },
   "1/闇色のスノードロップス_V101_DL_Scene.pck": {
     "profile": 7
+  },
+  "2/Rewrite_Ignis_Memoria_Android_Scene.pck": {
+    "profile": 14
+  },
+  "2/Rewrite_Ignis_Memoria_Android_Starter_Scene.pck": {
+    "profile": 14
   },
   "2/射精管理上手な小悪魔娘_Scene.pck": {
     "profile": 0
