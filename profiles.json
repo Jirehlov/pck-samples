@@ -17,6 +17,9 @@
   "0/APOLLOCRISIS_Scene.pck": {
     "profile": 0
   },
+  "0/ChihayaRolling_WE_Ver1.01_Scene.pck": {
+    "profile": 6
+  },
   "0/Floral_Flowlove_Scene.pck": {
     "profile": 0
   },
@@ -45,7 +48,7 @@
     "profile": 2
   },
   "0/LOOPERS_Mobile_Scene.pck": {
-    "profile": 10
+    "profile": 8
   },
   "0/LOOPERS_PLUS_V1.10_Scene.pck": {
     "profile": 0
@@ -74,16 +77,16 @@
     "profile": 0
   },
   "0/Summer_Pockets_Mobile_2019_Scene.pck": {
-    "profile": 14
+    "profile": 5
   },
   "0/Summer_Pockets_Mobile_Android_APK_Starter_Scene.pck": {
-    "profile": 14
+    "profile": 5
   },
   "0/Summer_Pockets_Mobile_Scene.pck": {
-    "profile": 10
+    "profile": 8
   },
   "0/Summer_Pockets_Mobile_Starter_Scene.pck": {
-    "profile": 10
+    "profile": 8
   },
   "0/Summer_Pockets_Reflection_Blue_DL_Scene.pck": {
     "profile": 0
@@ -100,6 +103,9 @@
   "0/SweetSummerRainbow_trial_Scene.pck": {
     "profile": 2
   },
+  "0/TheGodofDeath_HD_Scene.pck": {
+    "profile": 6
+  },
   "0/いきなりサキュバス_trial2_Scene.pck": {
     "profile": 0
   },
@@ -109,8 +115,29 @@
   "0/さよならを教えて_Scene.pck": {
     "profile": 0
   },
+  "0/ななみとこのみのおしえてA・B・C_Scene.pck": {
+    "profile": 7
+  },
+  "0/はつゆきパズル_Scene.pck": {
+    "profile": 3
+  },
   "0/アナスタシアと7人の姫女神_Scene.pck": {
     "profile": 0
+  },
+  "0/キサラギGOLDSTAR_Scene.pck": {
+    "profile": 7
+  },
+  "0/キサラギGOLDSTAR_trial_Scene.pck": {
+    "profile": 7
+  },
+  "0/キサラギGOLDSTAR_update_Ver101_Scene.pck": {
+    "profile": 7
+  },
+  "0/ノーブルリージュ_第一巻プレビュー版_Scene.pck": {
+    "profile": 6
+  },
+  "0/ノーブルリージュ_第二話ダイジェスト版_Scene.pck": {
+    "profile": 6
   },
   "0/ハイアングル_DL_Scene.pck": {
     "profile": 2
@@ -124,6 +151,15 @@
   "0/パパ活あやちゃんと種付けおじさん_trial_Scene.pck": {
     "profile": 0
   },
+  "0/フラグへし折り男_trial2_Scene.pck": {
+    "profile": 7
+  },
+  "0/ムコ取り十番勝負！_patch_Scene.pck": {
+    "profile": 6
+  },
+  "0/ムコ取り十番勝負！_trial_Scene.pck": {
+    "profile": 6
+  },
   "0/モザイクの天使_patch_V1.1_Scene.pck": {
     "profile": 0
   },
@@ -132,6 +168,9 @@
   },
   "0/妹を汚した記憶_trial_Scene.pck": {
     "profile": 2
+  },
+  "0/姫剣士エステル_trial_Scene.pck": {
+    "profile": 15
   },
   "0/射精管理上手な小悪魔娘_trial_Scene.pck": {
     "profile": 2
@@ -176,13 +215,10 @@
     "profile": 0
   },
   "1/Angel_Beats_Operation_Wars_iOS_Starter_Build1.0.5.2_Scene.pck": {
-    "profile": 14
+    "profile": 5
   },
   "1/ChihayaRolling_Scene.pck": {
-    "profile": 6
-  },
-  "1/ChihayaRolling_WE_Ver1.01_Scene.pck": {
-    "profile": 17
+    "profile": 4
   },
   "1/CLANNAD_Steam_ZH_Scene.pck": {
     "profile": 2
@@ -230,16 +266,16 @@
     "profile": 0
   },
   "1/hatuyuki_Scene.pck": {
-    "profile": 0
+    "profile": 3
   },
   "1/hatuyuki_trial_Scene.pck": {
-    "profile": 0
+    "profile": 3
   },
   "1/hatuyuki_update_Ver101_Scene.pck": {
-    "profile": 0
+    "profile": 3
   },
   "1/hatuyuki_update_Ver102b_Scene.pck": {
-    "profile": 0
+    "profile": 3
   },
   "1/HOLYBREAKER2_Scene.pck": {
     "profile": 0
@@ -263,25 +299,25 @@
     "profile": 0
   },
   "1/Little_Busters_SS_Vol.1_iOS_V1.0.0_Scene.pck": {
-    "profile": 12
+    "profile": 9
   },
   "1/Little_Busters_SS_Vol.1_iOS_V1.0.1_Scene.pck": {
-    "profile": 12
+    "profile": 9
   },
   "1/Little_Busters_SS_Vol.1_V1.0.1_Scene.pck": {
-    "profile": 12
+    "profile": 9
   },
   "1/Little_Busters_SS_Vol.2_V1.0.1_Scene.pck": {
-    "profile": 12
+    "profile": 9
   },
   "1/Little_Busters_SS_Vol.3_V1.0.0_Scene.pck": {
-    "profile": 12
+    "profile": 9
   },
   "1/Little_Busters_SS_Vol.4_V1.0.0_Scene.pck": {
-    "profile": 13
+    "profile": 10
   },
   "1/Little_Busters_SS_Vol.5_V1.0.0_Scene.pck": {
-    "profile": 14
+    "profile": 5
   },
   "1/LOOPERS_PLUS_Scene.pck": {
     "profile": 0
@@ -323,7 +359,7 @@
     "profile": 0
   },
   "1/LUNARiA_Mobile_Scene.pck": {
-    "profile": 10
+    "profile": 8
   },
   "1/LUNARiA_trial_Scene.pck": {
     "profile": 0
@@ -333,28 +369,28 @@
     "allow_invalid": true
   },
   "1/planetarian_iOS_V1.0.0_JP_Scene.pck": {
-    "profile": 12
+    "profile": 16
   },
   "1/planetarian_iOS_V1.0.1_JP_Scene.pck": {
-    "profile": 12
+    "profile": 16
   },
   "1/planetarian_iOS_V1.0.2_EN_Scene.pck": {
-    "profile": 13
+    "profile": 10
   },
   "1/planetarian_iOS_V1.0.2_JP_Scene.pck": {
-    "profile": 13
+    "profile": 10
   },
   "1/planetarian_iOS_V1.0.3_EN_Scene.pck": {
-    "profile": 14
+    "profile": 5
   },
   "1/planetarian_iOS_V1.0.3_JP_Scene.pck": {
-    "profile": 14
+    "profile": 5
   },
   "1/Rewrite_Cradles_Tale_Scene.pck": {
     "profile": 0
   },
   "1/Rewrite_Harvest_festa_Scene.pck": {
-    "profile": 9
+    "profile": 17
   },
   "1/Rewrite_plus_EN_Scene.pck": {
     "profile": 2
@@ -366,10 +402,10 @@
     "profile": 4
   },
   "1/Rewrite_trial_scene.pck": {
-    "profile": 8
+    "profile": 15
   },
   "1/Rewrite_trial_Ver200_Scene.pck": {
-    "profile": 16
+    "profile": 14
   },
   "1/Rewrite_オカ研活動記録外伝_1_Scene.pck": {
     "profile": 0
@@ -396,13 +432,13 @@
     "profile": 0
   },
   "1/Summer_Pockets_Mobile_2019_Starter_Scene.pck": {
-    "profile": 14
+    "profile": 5
   },
   "1/Summer_Pockets_Reflection_Blue_Mobile_iOS_Scene.pck": {
-    "profile": 14
+    "profile": 5
   },
   "1/Summer_Pockets_Reflection_Blue_Mobile_Scene.pck": {
-    "profile": 10
+    "profile": 8
   },
   "1/Summer_Pockets_Reflection_Blue_Scene.pck": {
     "profile": 0
@@ -415,9 +451,6 @@
   },
   "1/SweetSummerRainbow_Scene.pck": {
     "profile": 2
-  },
-  "1/TheGodofDeath_HD_Scene.pck": {
-    "profile": 3
   },
   "1/ZION_jkmiko_trial_Scene.pck": {
     "profile": 0
@@ -476,17 +509,11 @@
   "1/ないしょのないしょ！_V104a_Scene.pck": {
     "profile": 0
   },
-  "1/ななみとこのみのおしえてA・B・C_Scene.pck": {
-    "profile": 5
-  },
-  "1/はつゆきパズル_Scene.pck": {
-    "profile": 2
-  },
   "1/ましろサマー_Scene.pck": {
-    "profile": 2
+    "profile": 3
   },
   "1/ましろサマー_trial_Scene.pck": {
-    "profile": 2
+    "profile": 3
   },
   "1/みことのり! ～妹巫女と中出し除霊～_Scene.pck": {
     "profile": 2
@@ -516,19 +543,10 @@
     "profile": 0
   },
   "1/カルマルカ_Scene.pck": {
-    "profile": 6
+    "profile": 11
   },
   "1/カルマルカ_trial_Scene.pck": {
-    "profile": 6
-  },
-  "1/キサラギGOLDSTAR_Scene.pck": {
-    "profile": 5
-  },
-  "1/キサラギGOLDSTAR_trial_Scene.pck": {
-    "profile": 5
-  },
-  "1/キサラギGOLDSTAR_update_Ver101_Scene.pck": {
-    "profile": 5
+    "profile": 11
   },
   "1/キラキラモンスターズ_Scene.pck": {
     "profile": 0
@@ -545,20 +563,11 @@
   "1/ノーブルリージュ_Scene.pck": {
     "profile": 4
   },
-  "1/ノーブルリージュ_第一巻プレビュー版_Scene.pck": {
-    "profile": 17
-  },
-  "1/ノーブルリージュ_第二話ダイジェスト版_Scene.pck": {
-    "profile": 17
-  },
   "1/ハイアングル_trial_Scene.pck": {
     "profile": 2
   },
   "1/パコマネ_trial_Scene.pck": {
     "profile": 0
-  },
-  "1/フラグへし折り男_trial2_Scene.pck": {
-    "profile": 5
   },
   "1/プリマドール_冬空花火／雪華文様_DL版_Scene.pck": {
     "profile": 0
@@ -568,12 +577,6 @@
   },
   "1/プリマドール_無名典礼_trial_Scene.pck": {
     "profile": 0
-  },
-  "1/ムコ取り十番勝負！_patch_Scene.pck": {
-    "profile": 17
-  },
-  "1/ムコ取り十番勝負！_trial_Scene.pck": {
-    "profile": 17
   },
   "1/モザイクの天使_trial_Scene.pck": {
     "profile": 0
@@ -666,13 +669,13 @@
     "profile": 0
   },
   "1/夏色あさがおレジデンス_H_trial_Scene.pck": {
-    "profile": 0
+    "profile": 3
   },
   "1/夏色あさがおレジデンス_Scene.pck": {
-    "profile": 0
+    "profile": 3
   },
   "1/夏色あさがおレジデンス_trial_Scene.pck": {
-    "profile": 0
+    "profile": 3
   },
   "1/天瀬島は色恋ざかり_体験版_Scene.pck": {
     "profile": 0
@@ -692,9 +695,6 @@
   "1/妹バブ！_trial_Scene.pck": {
     "profile": 2
   },
-  "1/姫剣士エステル_trial_Scene.pck": {
-    "profile": 18
-  },
   "1/娼姫レティシア_リマスター豪華特典版_trial_Scene.pck": {
     "profile": 2
   },
@@ -705,13 +705,13 @@
     "profile": 0
   },
   "1/学園退魔！ホーリー×モーリー_trial2_Scene.pck": {
-    "profile": 7
+    "profile": 4
   },
   "1/学園退魔！ホーリー×モーリー_trial_Scene.pck": {
-    "profile": 7
+    "profile": 4
   },
   "1/学園退魔！ホーリー×モーリー_update_Ver101_Scene.pck": {
-    "profile": 7
+    "profile": 4
   },
   "1/巫女姫淫魔伝_Scene.pck": {
     "profile": 0
@@ -723,13 +723,13 @@
     "profile": 0
   },
   "1/恋愛家庭教師ルルミ_Scene.pck": {
-    "profile": 7
+    "profile": 4
   },
   "1/恋愛家庭教師ルルミ_trial2_Scene.pck": {
-    "profile": 7
+    "profile": 4
   },
   "1/恋愛家庭教師ルルミ_update_Ver101_Scene.pck": {
-    "profile": 7
+    "profile": 4
   },
   "1/敗北の淫獣ハンター・月氷姫_Scene.pck": {
     "profile": 0
@@ -765,10 +765,10 @@
     "profile": 0
   },
   "1/星逢のプリズムギア_Scene.pck": {
-    "profile": 11
+    "profile": 12
   },
   "1/星逢のプリズムギア_trial_Scene.pck": {
-    "profile": 11
+    "profile": 12
   },
   "1/月の彼方で逢いましょう_Scene.pck": {
     "profile": 0
@@ -801,10 +801,10 @@
     "profile": 0
   },
   "1/牝アイドル_Scene.pck": {
-    "profile": 0
+    "profile": 3
   },
   "1/牝アイドル_trial_Scene.pck": {
-    "profile": 0
+    "profile": 3
   },
   "1/生イキＪＫが語る痴漢電車_trial_Scene.pck": {
     "profile": 0
@@ -834,7 +834,7 @@
     "profile": 0
   },
   "1/眠れる花は春をまつ_Scene.pck": {
-    "profile": 0
+    "profile": 3
   },
   "1/神曲奏界ポリフォニカ ～Farewell Song～_Scene.pck": {
     "profile": 0
@@ -870,7 +870,7 @@
     "profile": 2
   },
   "1/葬送鬼レギナルト_trial_Scene.pck": {
-    "profile": 2
+    "profile": 3
   },
   "1/見習い女盗賊_trial_Scene.pck": {
     "profile": 0
@@ -882,16 +882,16 @@
     "profile": 0
   },
   "1/闇色のスノードロップス_DL_Scene.pck": {
-    "profile": 7
+    "profile": 4
   },
   "1/闇色のスノードロップス_trial_Ver1.0_Scene.pck": {
-    "profile": 16
+    "profile": 14
   },
   "1/闇色のスノードロップス_trial_Ver2.1_Scene.pck": {
-    "profile": 7
+    "profile": 4
   },
   "1/闇色のスノードロップス_V101_DL_Scene.pck": {
-    "profile": 7
+    "profile": 4
   },
   "1/隷属の姫騎士姉妹_trial_Scene.pck": {
     "profile": 0
@@ -918,27 +918,27 @@
     "profile": 0
   },
   "2/Rewrite_Ignis_Memoria_Android_Scene.pck": {
-    "profile": 14
+    "profile": 5
   },
   "2/Rewrite_Ignis_Memoria_Android_Starter_Scene.pck": {
-    "profile": 14
+    "profile": 5
   },
   "2/メアメアメアSP_trial_Scene.pck": {
-    "profile": 20
+    "profile": 18
   },
   "2/偽りのアリス_20261215_07_Scene.pck": {
-    "profile": 15
+    "profile": 13
   },
   "2/偽りのアリス_20261215_07_Starter_Scene.pck": {
-    "profile": 15
+    "profile": 13
   },
   "2/射精管理上手な小悪魔娘_Scene.pck": {
     "profile": 0
   },
   "2/異種族の虜姫_trial_Scene.pck": {
-    "profile": 19
+    "profile": 3
   },
   "2/眠れる花は春をまつ_trial_Scene.pck": {
-    "profile": 3
+    "profile": 6
   }
 }
